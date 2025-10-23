@@ -1,7 +1,7 @@
-from sqlite3 import Connection
+from sqlite3 import Connection as SqliteConnection
 
 class ProductsRepository:
-    def __init__(self, conn: Connection) -> None:
+    def __init__(self, conn: SqliteConnection) -> None:
         self.__conn = conn
 
     def find_product_by_name(self, product_name: str) -> tuple:
